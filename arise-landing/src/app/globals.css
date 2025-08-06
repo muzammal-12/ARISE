@@ -1,0 +1,338 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* Navbar */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  box-shadow: 0 0 5px #FFC107, 0 0 10px #FFC107; /* Reduced glow effect */
+  transition: all 0.3s ease;
+}
+
+nav img {
+  height: 60px; /* Increased logo size */
+  margin-right: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+/* Navbar links */
+nav ul li a {
+  position: relative;
+  text-decoration: none;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 8px 0;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #FFC107;
+  text-shadow: 0 0 4px #FFC107, 0 0 8px #FFC107; /* Slight glow */
+}
+
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 3px;
+  background: #FFC107;
+  transition: width 0.3s ease;
+}
+
+nav ul li a:hover::after,
+nav ul li a.active::after {
+  width: 100%;
+}
+
+nav ul li a.active {
+  color: #FFC107;
+  text-shadow: 0 0 6px #FFC107, 0 0 12px #FFC107; /* Slight glow */
+}
+
+/* Get in Touch button */
+nav .btn {
+  background: #FFC107;
+  color: #000;
+  padding: 10px 20px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+nav .btn:hover {
+  background: #FFD54F;
+  box-shadow: 0 0 5px #FFC107, 0 0 10px #FFC107, 0 0 15px #FFC107; /* Less glow on hover */
+}
+
+/* Hero Section - Background Image */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+  background-image: url('/background-image.png'); /* Path to your image */
+  background-size: cover; /* Ensures the image covers the entire section */
+  background-position: center center; /* Centers the background image */
+  background-attachment: fixed; /* Keeps the background fixed during scrolling */
+}
+
+.hero h1 {
+  font-size: 4rem; /* Increased font size */
+  font-weight: bold;
+}
+
+.hero h1 span {
+  color: #FFC107;
+}
+
+.hero p {
+  margin-top: 1rem;
+  color: #ccc;
+  max-width: 800px; /* Increased max-width for text readability */
+  font-size: 1.5rem; /* Increased font size for better visibility */
+}
+
+/* Add padding around the Home section */
+#home {
+  padding: 5rem 2rem;
+}
+
+/* About Section */
+#about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 6rem 2rem;
+  max-width: 1100px;
+}
+
+#about img {
+  width: 50%;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+  margin-left: 96px; /* Moved image 1 inch to the right */
+}
+
+#about div {
+  flex: 1;
+  height: 100%; /* Ensure div takes full available height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Center content vertically */
+}
+
+#about h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+
+#about p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  height: 100%; /* Ensure the paragraph takes up the remaining space */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-bottom: 0;
+}
+
+/* Services */
+#services {
+  background: #111;
+  text-align: center;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+/* Service images */
+.service img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+.service {
+  background: #000;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid #222;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.service:hover {
+  border-color: #FFC107;
+  box-shadow: 0 0 15px #FFC107, 0 0 25px #FFC107;
+  transform: translateY(-5px);
+}
+
+.service span {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 0.8rem;
+}
+
+.service h3 {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.service p {
+  font-size: 0.9rem;
+  color: #ccc;
+  margin-top: 1rem;
+}
+
+/* CTA (Ready to Innovate) */
+.cta {
+  background: linear-gradient(180deg, #1a1200, #2b2200);
+  color: #fff;
+  text-align: center;
+  padding: 6rem 2rem;
+}
+
+.cta h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  font-weight: bold;
+}
+
+.cta p {
+  font-size: 1.2rem;
+  margin-bottom: 2.5rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.8;
+}
+
+.cta a {
+  display: inline-block;
+  background: #FFC107;
+  color: #000;
+  padding: 14px 36px;
+  border-radius: 999px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 20px rgba(255, 193, 7, 0.6);
+}
+
+.cta a:hover {
+  background: #FFD54F;
+  box-shadow: 0 0 15px #FFC107, 0 0 30px #FFC107, 0 0 50px #FFC107;
+}
+
+/* Useful Links Section */
+.useful-links {
+  background: #111;
+  color: #fff;
+  padding: 4rem 2rem;
+  display: flex;
+  flex-direction: column; /* Change flex direction to column */
+  align-items: center; /* Center align */
+  justify-content: center; /* Center content vertically */
+  text-align: center;
+}
+
+.useful-links h3 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem; /* Optional, adjust font size for better balance */
+}
+
+.useful-links ul {
+  list-style: none;
+}
+
+.useful-links ul li {
+  margin-bottom: 0.5rem;
+}
+
+.useful-links ul li a {
+  text-decoration: none;
+  color: #ccc;
+  transition: color 0.3s ease;
+}
+
+.useful-links ul li a:hover {
+  color: #FFC107;
+  text-shadow: 0 0 6px #FFC107;
+}
+
+/* Footer */
+footer {
+  background: #000;
+  color: #aaa;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Back to Top Button */
+#backToTop {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #FFC107;
+  color: #000;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  box-shadow: 0 0 10px #FFC107, 0 0 20px #FFC107;
+  transition: all 0.3s ease;
+  display: none; /* Hidden by default */
+  z-index: 2000;
+}
+
+#backToTop:hover {
+  background: #FFD54F;
+  box-shadow: 0 0 15px #FFC107, 0 0 30px #FFC107, 0 0 45px #FFC107;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}

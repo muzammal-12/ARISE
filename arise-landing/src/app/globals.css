@@ -24,22 +24,23 @@ nav {
   justify-content: space-between;
   align-items: center;
   z-index: 1000;
-  box-shadow: 0 0 5px #FFC107, 0 0 10px #FFC107; /* Reduced glow effect */
+  box-shadow: 0 0 5px #FFC107, 0 0 10px #FFC107;
   transition: all 0.3s ease;
+  flex-wrap: wrap;
 }
 
 nav img {
-  height: 60px; /* Increased logo size */
+  height: 60px;
   margin-right: 10px;
 }
 
 nav ul {
   list-style: none;
   display: flex;
+  flex-wrap: wrap;
   gap: 25px;
 }
 
-/* Navbar links */
 nav ul li a {
   position: relative;
   text-decoration: none;
@@ -52,7 +53,7 @@ nav ul li a {
 
 nav ul li a:hover {
   color: #FFC107;
-  text-shadow: 0 0 4px #FFC107, 0 0 8px #FFC107; /* Slight glow */
+  text-shadow: 0 0 4px #FFC107, 0 0 8px #FFC107;
 }
 
 nav ul li a::after {
@@ -73,10 +74,9 @@ nav ul li a.active::after {
 
 nav ul li a.active {
   color: #FFC107;
-  text-shadow: 0 0 6px #FFC107, 0 0 12px #FFC107; /* Slight glow */
+  text-shadow: 0 0 6px #FFC107, 0 0 12px #FFC107;
 }
 
-/* Get in Touch button */
 nav .btn {
   background: #FFC107;
   color: #000;
@@ -90,10 +90,10 @@ nav .btn {
 
 nav .btn:hover {
   background: #FFD54F;
-  box-shadow: 0 0 5px #FFC107, 0 0 10px #FFC107, 0 0 15px #FFC107; /* Less glow on hover */
+  box-shadow: 0 0 5px #FFC107, 0 0 10px #FFC107, 0 0 15px #FFC107;
 }
 
-/* Hero Section - Background Image */
+/* Hero Section */
 .hero {
   height: 100vh;
   display: flex;
@@ -102,14 +102,14 @@ nav .btn:hover {
   align-items: center;
   text-align: center;
   padding: 2rem;
-  background-image: url('/background-image.png'); /* Path to your image */
-  background-size: cover; /* Ensures the image covers the entire section */
-  background-position: center center; /* Centers the background image */
-  background-attachment: fixed; /* Keeps the background fixed during scrolling */
+  background-image: url('/background-image.png');
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
 }
 
 .hero h1 {
-  font-size: 4rem; /* Increased font size */
+  font-size: 4rem;
   font-weight: bold;
 }
 
@@ -120,11 +120,10 @@ nav .btn:hover {
 .hero p {
   margin-top: 1rem;
   color: #ccc;
-  max-width: 800px; /* Increased max-width for text readability */
-  font-size: 1.5rem; /* Increased font size for better visibility */
+  max-width: 800px;
+  font-size: 1.5rem;
 }
 
-/* Add padding around the Home section */
 #home {
   padding: 5rem 2rem;
 }
@@ -137,21 +136,22 @@ nav .btn:hover {
   gap: 2rem;
   padding: 6rem 2rem;
   max-width: 1100px;
+  margin: auto;
 }
 
 #about img {
   width: 50%;
   border-radius: 12px;
   box-shadow: 0 0 15px rgba(0,0,0,0.5);
-  margin-left: 96px; /* Moved image 1 inch to the right */
+  margin-left: 96px;
 }
 
 #about div {
   flex: 1;
-  height: 100%; /* Ensure div takes full available height */
+  height: 100%;
   display: flex;
   flex-direction: column;
-  justify-content: center; /* Center content vertically */
+  justify-content: center;
 }
 
 #about h2 {
@@ -162,10 +162,6 @@ nav .btn:hover {
 #about p {
   font-size: 1.1rem;
   line-height: 1.8;
-  height: 100%; /* Ensure the paragraph takes up the remaining space */
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
   margin-bottom: 0;
 }
 
@@ -180,9 +176,9 @@ nav .btn:hover {
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 1.5rem;
   margin-top: 2rem;
+  padding: 0 2rem;
 }
 
-/* Service images */
 .service img {
   width: 100%;
   height: 180px;
@@ -223,7 +219,7 @@ nav .btn:hover {
   margin-top: 1rem;
 }
 
-/* CTA (Ready to Innovate) */
+/* CTA */
 .cta {
   background: linear-gradient(180deg, #1a1200, #2b2200);
   color: #fff;
@@ -264,21 +260,21 @@ nav .btn:hover {
   box-shadow: 0 0 15px #FFC107, 0 0 30px #FFC107, 0 0 50px #FFC107;
 }
 
-/* Useful Links Section */
+/* Useful Links */
 .useful-links {
   background: #111;
   color: #fff;
   padding: 4rem 2rem;
   display: flex;
-  flex-direction: column; /* Change flex direction to column */
-  align-items: center; /* Center align */
-  justify-content: center; /* Center content vertically */
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   text-align: center;
 }
 
 .useful-links h3 {
   margin-bottom: 1rem;
-  font-size: 1.5rem; /* Optional, adjust font size for better balance */
+  font-size: 1.5rem;
 }
 
 .useful-links ul {
@@ -308,7 +304,7 @@ footer {
   padding: 2rem;
 }
 
-/* Back to Top Button */
+/* Back to Top */
 #backToTop {
   position: fixed;
   bottom: 20px;
@@ -323,7 +319,7 @@ footer {
   cursor: pointer;
   box-shadow: 0 0 10px #FFC107, 0 0 20px #FFC107;
   transition: all 0.3s ease;
-  display: none; /* Hidden by default */
+  display: none;
   z-index: 2000;
 }
 
@@ -332,7 +328,172 @@ footer {
   box-shadow: 0 0 15px #FFC107, 0 0 30px #FFC107, 0 0 45px #FFC107;
 }
 
-/* Smooth scroll */
+/* Smooth Scroll */
 html {
   scroll-behavior: smooth;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  nav ul {
+    gap: 16px;
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+  }
+
+  .hero p {
+    font-size: 1.2rem;
+    max-width: 90%;
+  }
+
+  #about {
+    flex-direction: column;
+    padding: 4rem 1.5rem;
+    text-align: center;
+  }
+
+  #about img {
+    width: 90%;
+    margin-left: 0;
+    margin-top: 2rem;
+  }
+
+  #about h2 {
+    font-size: 2rem;
+  }
+
+  .cta h2 {
+    font-size: 2rem;
+  }
+
+  .cta p {
+    font-size: 1rem;
+  }
+
+  .cta a {
+    padding: 12px 24px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+  }
+
+  nav img {
+    height: 50px;
+  }
+
+  nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+    margin-top: 0;
+  }
+
+  nav ul li a {
+    font-size: 0.95rem;
+  }
+
+  nav .btn {
+    font-size: 0.9rem;
+    padding: 8px 16px;
+    margin-left: 8px;
+    margin-top: 0;
+  }
+
+  .hero {
+    padding: 4rem 1rem;
+    background-attachment: scroll;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    padding: 0 1rem;
+  }
+
+  .service {
+    padding: 1.5rem;
+  }
+
+  .cta {
+    padding: 4rem 1rem;
+  }
+
+  .cta h2 {
+    font-size: 1.8rem;
+  }
+
+  .cta p {
+    font-size: 0.95rem;
+  }
+
+  .useful-links {
+    padding: 3rem 1rem;
+  }
+
+  footer {
+    padding: 1.5rem;
+    font-size: 0.9rem;
+  }
+
+  #backToTop {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  nav img {
+    height: 40px;
+  }
+
+  nav ul li a {
+    font-size: 0.9rem;
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero p {
+    font-size: 0.95rem;
+  }
+
+  #about h2 {
+    font-size: 1.6rem;
+  }
+
+  .cta h2 {
+    font-size: 1.6rem;
+  }
+
+  .cta a {
+    padding: 10px 20px;
+    font-size: 1rem;
+  }
+
+  #backToTop {
+    right: 10px;
+    bottom: 10px;
+  }
 }
